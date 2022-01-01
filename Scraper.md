@@ -39,9 +39,9 @@ Just do the following instructions below:
 1. Open CMD 
 2. Set Environment
 
-   ![environtment](uploads/ed92e22c44f39a2ba7a964e082c9227d/environtment.PNG)
+   ![environtment](https://drive.google.com/file/d/1zwUvN3HoqnP6li80N0fn9H_YAbNdRh_u/view)
 3. Run the scraper by type `python scrape_by_basket2.py` and you will get this display:
-![validasi](uploads/3ea40021f02bf1386f629a776814f0e3/validasi.PNG)
+   ![validasi](https://drive.google.com/file/d/16mzJM_q9TrL3_0KlI4mQGspdXxkENwa5/view)
 
 4. Here is the full code:
 ```python
