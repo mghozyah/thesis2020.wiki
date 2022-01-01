@@ -5,9 +5,9 @@ The data that has been collected is going into some preprocessing phase that fix
 to calculate the CPI in the end.
 
 This project consist wiki that provides some instruction about the code, which divided by several parts. Those are:
-*  [About me](https://git.stis.ac.id/mghozyah/marketplace-data-cpi/-/wikis/About)
+*  [About me](https://github.com/mghozyah/thesis2020/wiki/About-me)
 *  Documentation
-    *  [Data Collection Method: Web-scraper](/Data-Collection-Method:-Web-scraper)
+    *  [Data Collection Method: Web-scraper](/Web-scraper)
     *  [Data Preprocessing](/Data-Preprocessing)
     *  [CPI Calculation](/CPI-Calculation)
 *  [References](/References)
