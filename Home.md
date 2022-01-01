@@ -5,11 +5,11 @@ The data that has been collected is going into some preprocessing phase that fix
 to calculate the CPI in the end.
 
 This project consist wiki that provides some instruction about the code, which divided by several parts. Those are:
-*  [About me](https://github.com/mghozyah/thesis2020/wiki/About-me)
+*  [About me](https://github.com/mghozyah/thesis2020/wiki/About)
 *  Documentation
-    *  [Data Collection Method: Web-scraper](https://github.com/mghozyah/thesis2020/wiki//Web-scraper)
-    *  [Data Preprocessing]: Sorry it's private
-    *  [CPI Calculation]: Sorry it's private
-*  [References](/References)
+    *  [Data Collection Method: Web-scraper](https://github.com/mghozyah/thesis2020/wiki/Scraper)
+    *  [Data Preprocessing](https://github.com/mghozyah/thesis2020/): Sorry it's private
+    *  [CPI Calculation](https://github.com/mghozyah/thesis2020/): Sorry it's private
+*  [References](https://github.com/mghozyah/thesis2020/wiki//References)
 
 For future information please contact me by email: 16.9293@stis.ac.id
