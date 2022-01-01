@@ -8,8 +8,8 @@ This project consist wiki that provides some instruction about the code, which d
 *  [About me](https://github.com/mghozyah/thesis2020/wiki/About)
 *  Documentation
     *  [Data Collection Method: Web-scraper](https://github.com/mghozyah/thesis2020/wiki/Scraper)
-    *  [Data Preprocessing](https://github.com/mghozyah/thesis2020/): Sorry it's private
-    *  [CPI Calculation](https://github.com/mghozyah/thesis2020/): Sorry it's private
+    *  [Data Preprocessing](https://github.com/mghozyah/thesis2020/wiki/Home): Sorry it's private
+    *  [CPI Calculation](https://github.com/mghozyah/thesis2020/wiki/Home): Sorry it's private
 *  [References](https://github.com/mghozyah/thesis2020/wiki//References)
 
 For future information please contact me by email: 16.9293@stis.ac.id
